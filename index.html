@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qarni Fast Food | Fresh Burgers, Fries & More</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background-color: #111111; color: #f5f5f5; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    /* Header */
+    header {
+      background: #1a1a1a;
+      padding: 15px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 2px solid #e63946;
+    }
+    .logo { font-size: 1.5rem; font-weight: 800; color: #ffb703; letter-spacing: 1px; }
+    .logo span { color: #e63946; }
+    nav a { margin-left: 20px; font-weight: 600; font-size: 0.95rem; transition: color 0.3s; }
+    nav a:hover { color: #ffb703; }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                  url('https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .hero h1 { font-size: 2.8rem; color: #ffb703; margin-bottom: 10px; }
+    .hero p { font-size: 1.2rem; color: #e0e0e0; margin-bottom: 25px; }
+    .btn-group { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+    .btn {
+      padding: 12px 26px;
+      border-radius: 30px;
+      font-weight: 700;
+      font-size: 1rem;
+      display: inline-block;
+      transition: transform 0.2s, opacity 0.2s;
+    }
+    .btn:hover { transform: scale(1.05); opacity: 0.95; }
+    .btn-whatsapp { background: #25D366; color: #fff; }
+    .btn-call { background: #e63946; color: #fff; }
+
+    /* Sections */
+    section { padding: 60px 5%; max-width: 1100px; margin: auto; }
+    h2.section-title {
+      text-align: center;
+      font-size: 2rem;
+      color: #ffb703;
+      margin-bottom: 35px;
+      position: relative;
+    }
+    h2.section-title::after {
+      content: '';
+      width: 60px;
+      height: 4px;
+      background: #e63946;
+      display: block;
+      margin: 8px auto 0;
+      border-radius: 2px;
+    }
+
+    /* Menu Grid */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .menu-card {
+      background: #1e1e1e;
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid #333;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .menu-card h3 { font-size: 1.1rem; color: #fff; margin-bottom: 4px; }
+    .menu-card p { font-size: 0.85rem; color: #bbb; }
+    .price { font-size: 1.1rem; font-weight: 800; color: #ffb703; white-space: nowrap; margin-left: 12px; }
+
+    /* Info & Map */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      align-items: center;
+    }
+    .info-box { background: #1e1e1e; padding: 25px; border-radius: 12px; border: 1px solid #333; }
+    .info-box p { margin-bottom: 14px; font-size: 1rem; }
+    .info-box strong { color: #ffb703; }
+    iframe { width: 100%; height: 280px; border: 0; border-radius: 12px; }
+
+    /* Footer */
+    footer {
+      background: #1a1a1a;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #aaa;
+      border-top: 1px solid #333;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 2rem; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">QARNI <span>FAST FOOD</span></div>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Location & Hours</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Qarni Fast Food</h1>
+    <p>Hot, Fresh & Delicious Burgers, Fries, Wraps & Cold Drinks — Open Daily Until 2 AM!</p>
+    <div class="btn-group">
+      <a class="btn btn-whatsapp" href="https://wa.me/923351424975?text=Assalam%20o%20Alaikum%2C%20I%20want%20to%20place%20an%20order%20from%20Qarni%20Fast%20Food" target="_blank">Order on WhatsApp</a>
+      <a class="btn btn-call" href="tel:+923351424975">Call: 0335 1424975</a>
+    </div>
+  </div>
+
+  <section id="menu">
+    <h2 class="section-title">Our Menu</h2>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div>
+          <h3>Zinger Burger</h3>
+          <p>Crispy chicken fillet with fresh mayo & lettuce</p>
+        </div>
+        <div class="price">Rs. 420</div>
+      </div>
+      <div class="menu-card">
+        <div>
+          <h3>Chicken Patty Burger</h3>
+          <p>Juicy chicken patty with special sauce</p>
+        </div>
+        <div class="price">Rs. 280</div>
+      </div>
+      <div class="menu-card">
+        <div>
+          <h3>Loaded Cheese Fries</h3>
+          <p>Crispy fries topped with melted cheese & jalapeños</p>
+        </div>
+        <div class="price">Rs. 350</div>
+      </div>
+      <div class="menu-card">
+        <div>
+          <h3>Chicken Paratha Roll / Wrap</h3>
+          <p>Spicy grilled chicken wrapped in soft paratha</p>
+        </div>
+        <div class="price">Rs. 300</div>
+      </div>
+      <div class="menu-card">
+        <div>
+          <h3>Club Sandwich</h3>
+          <p>Triple-layer grilled sandwich with fries</p>
+        </div>
+        <div class="price">Rs. 450</div>
+      </div>
+      <div class="menu-card">
+        <div>
+          <h3>Cold Drink (Regular / 1.5L)</h3>
+          <p>Chilled soft drinks</p>
+        </div>
+        <div class="price">Rs. 100+</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Visit & Contact Us</h2>
+    <div class="contact-grid">
+      <div class="info-box">
+        <p><strong>📍 Address:</strong><br>Nauthy Jageer, Street No 05 A, Phool Nagar, 55260, Pakistan</p>
+        <p><strong>📞 Phone / WhatsApp:</strong><br><a href="tel:+923351424975">0335 1424975</a></p>
+        <p><strong>⏰ Opening Hours:</strong><br>Open Daily until 2:00 AM</p>
+        <a class="btn btn-whatsapp" style="width:100%; text-align:center; margin-top:10px;" href="https://wa.me/923351424975?text=Assalam%20o%20Alaikum%2C%20I%20want%20to%20order%20from%20Qarni%20Fast%20Food" target="_blank">Message on WhatsApp</a>
+      </div>
+      <div>
+        <iframe
+          src="https://maps.google.com/maps?q=Nauthy%20Jageer,%20Phool%20Nagar,%20Pakistan&t=&z=14&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Qarni Fast Food — Phool Nagar. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
